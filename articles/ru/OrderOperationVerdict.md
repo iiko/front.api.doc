@@ -1,7 +1,7 @@
 ---
 title: Как работать с результатом обработчиков событий перед операциями с заказом
 layout: default
-tags: v10 v10preview4
+tags: v10
 permalink: /v10/ru/OrderOperationVerdict.html
 ---
 
@@ -32,7 +32,7 @@ permalink: /v10/ru/OrderOperationVerdict.html
 - `initiatorPluginVersion` — версия плагина, может быть `null`;
 - `initiatorPluginModuleId` — идентификатор модуля плагина.
 
-Если операция инициирована через UI фронта, все три значения будут `null`. Если оплату или разделение по ФР запросил ведомый терминал, на главной кассе эти параметры также будут `null`.
+Если операция инициирована через UI фронта, все 3 значения будут `null`. Если оплату или разделение по ФР запросил ведомый терминал, на главной кассе эти параметры также будут `null`.
 
 Кроме того, в аргументы обработчика нового события `BeforeOrderSplittedByCashRegisters` передаются данные о будущих заказах, которые должны образоваться после разделения — `parts` ([`OrderSplitPart`](https://iiko.github.io/front.api.sdk/v10/html/T_Resto_Front_Api_Data_Orders_OrderSplitPart.htm)).
 
