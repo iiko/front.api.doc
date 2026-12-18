@@ -1,5 +1,5 @@
 ---
-title: Отладка
+title: Отладка 
 layout: default
 permalink: /debugging.html
 redirect_from:
