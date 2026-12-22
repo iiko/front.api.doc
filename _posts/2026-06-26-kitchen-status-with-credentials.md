@@ -18,7 +18,7 @@ bool ChangeKitchenOrderItemsProcessingStatus(Guid kitchenOrderId, IReadOnlyList<
 
 ### Права
 
-Сотрудник, от имени которого выполняется операция, должен иметь право `CAN_CREATE_KITCHEN_ORDERS` — то же, что требуется для создания кухонного заказа. Если права нет, будет выброшено исключение [`PermissionDeniedException`](https://iiko.github.io/front.api.sdk/v10/html/T_Resto_Front_Api_Exceptions_PermissionDeniedException.htm). Подробнее о проверке прав — в статье [Проверка прав]({{ site.baseurl }}/articles/ru/CheckingPermissions.html).
+Сотрудник, от имени которого выполняется операция, должен иметь право `CAN_CREATE_KITCHEN_ORDERS` — то же, что требуется для создания кухонного заказа. Если права нет, будет выброшено исключение [`PermissionDeniedException`](https://iiko.github.io/front.api.sdk/v10/html/T_Resto_Front_Api_Exceptions_PermissionDeniedException.htm). Подробнее о проверке прав — в статье [Проверка прав]({{ site.baseurl }}/v7/ru/CheckingPermissions.html).
 
 `ICredentials` можно получить, например, методом `AuthenticateByPin`.
 
